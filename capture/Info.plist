@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>local.transcriptase.capture</string>
+    <key>CFBundleName</key>
+    <string>Transcriptase Capture</string>
+    <key>CFBundleExecutable</key>
+    <string>Capture</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSCameraUsageDescription</key>
+    <string>Transcriptase photographs your note pages with the webcam.</string>
+</dict>
+</plist>
